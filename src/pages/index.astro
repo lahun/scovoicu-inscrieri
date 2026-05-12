@@ -1,0 +1,123 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+---
+
+<Layout>
+  <Header />
+  <main id="main-content" class="app-layout px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl space-y-6">
+      <section
+        class="bg-surface/80 rounded-3xl p-8 shadow-lg ring-1 shadow-muted/20 ring-border sm:p-12"
+      >
+        <div class="space-y-4 text-center">
+          <p class="text-sm tracking-[0.35em] text-accent/80 uppercase">
+            Bine ați venit la
+          </p>
+          <h1
+            class="text-3xl leading-tight font-black text-foreground sm:text-5xl"
+          >
+            Școala Gimnazială
+            <span class="block text-accent/90">"Octavian Voicu"</span>
+            Bacău
+          </h1>
+        </div>
+
+        <div
+          class="mx-auto max-w-3xl space-y-6 text-justify text-sm leading-7 text-foreground/90 sm:text-base"
+        >
+          <p>
+            Situată la periferia orașului Bacău, Școala Gimnazială Octavian
+            Voicu este locul unde educația de calitate și dezvoltarea armonioasă
+            a copiilor se află în prim-plan.
+          </p>
+          <p>
+            Cu o tradiție îndelungată în învățământ, școala noastră oferă un
+            mediu sigur, prietenos și stimulativ pentru elevi, unde aceștia sunt
+            încurajați să își descopere pasiunile, să își dezvolte abilitățile
+            și să atingă potențialul maxim.
+          </p>
+          <p>
+            Misiunea noastră este să formăm viitorii cetățeni ai comunității,
+            pregătindu-i atât academic, cât și din punct de vedere al valorilor
+            umane. Profesorii noștri dedicați aplică metode moderne de predare,
+            adaptate nevoilor fiecărui elev, într-o atmosferă plină de încredere
+            și respect reciproc.
+          </p>
+          <p>
+            Ne mândrim cu rezultatele elevilor noștri, fie că este vorba despre
+            performanțe la examene, concursuri școlare sau implicare în
+            activități extracurriculare. Printr-o abordare centrată pe elev, ne
+            dorim să cultivăm curiozitatea intelectuală, creativitatea și
+            spiritul de colaborare.
+          </p>
+          <p>
+            Vă invităm să descoperiți mai multe despre noi și să faceți parte
+            din comunitatea noastră școlară!
+          </p>
+        </div>
+      </section>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <article
+          class="rounded-3xl border border-accent/20 bg-accent/10 p-6 shadow-sm shadow-accent/10"
+        >
+          <h2 class="mb-4 text-xl font-semibold text-foreground">Deviza</h2>
+          <p class="text-xs leading-6 text-foreground/90 sm:text-sm">
+            Numai împreună învățând reușim să ne pregătim pentru o societate
+            optimă! Copiii de azi clădesc statul de mâine, ei învață și aleg
+            conștient!
+          </p>
+        </article>
+        <article
+          class="rounded-3xl border border-accent/20 bg-accent/10 p-6 shadow-sm shadow-accent/10"
+        >
+          <h2 class="mb-4 text-xl font-semibold text-foreground">Misiunea</h2>
+          <p class="text-xs leading-6 text-foreground/90 sm:text-sm">
+            Se oferă educație la standard de calitate prin centrarea învățării
+            pe elev, pentru desăvârșirea intelectuală, morală și profesională a
+            elevilor, în vederea adaptării la schimbarea continuă a societății,
+            condiție esențială a progresului economic și cultural.
+          </p>
+        </article>
+      </div>
+      <div
+        class="mt-8 rounded-3xl border border-border bg-background/90 p-4 shadow-sm shadow-muted/10 sm:p-6"
+      >
+        <img
+          src="/sursa/1.jpeg"
+          alt="Școala G gimnazială Octavian Voicu"
+          class="block h-auto w-full rounded-3xl object-cover"
+        />
+      </div>
+      <section
+        class="mt-8 rounded-3xl border border-border bg-background/90 p-6 shadow-sm shadow-muted/10 sm:p-8"
+      >
+        <div class="space-y-4">
+          <img
+            src="/sursa/2.jpeg"
+            alt="Imagine 2"
+            class="w-full rounded-3xl object-contain"
+          />
+          <img
+            src="/sursa/3.jpeg"
+            alt="Imagine 3"
+            class="w-full rounded-3xl object-contain"
+          />
+          <img
+            src="/sursa/4.jpeg"
+            alt="Imagine 4"
+            class="w-full rounded-3xl object-contain"
+          />
+          <img
+            src="/sursa/5.jpeg"
+            alt="Imagine 5"
+            class="w-full rounded-3xl object-contain"
+          />
+        </div>
+      </section>
+    </div>
+  </main>
+  <Footer />
+</Layout>
